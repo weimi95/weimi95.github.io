@@ -131,7 +131,7 @@ footer { margin-top: 2.6rem; color: var(--muted); font-size: 0.88rem; }
 <main>
   <a class="back" href="/weimi/">← 返回官网首页</a>
   <header>
-    <h1>微密文件 <span class="grad">WeiMi</span> · 更新日志<span class="badge">v1.2.47</span></h1>
+    <h1>微密文件 <span class="grad">WeiMi</span> · 更新日志<span class="badge">v1.2.50</span></h1>
     <p class="sub">
       按时间倒序记录每一版改了什么，方便日后回看「某个功能是哪一版加的」。
       下载最新版见<a href="/weimi/">官网首页</a>。
@@ -140,6 +140,29 @@ footer { margin-top: 2.6rem; color: var(--muted); font-size: 0.88rem; }
 
   <ul class="log">
     <li class="current">
+      <span class="ver">v1.2.50</span><span class="date">2026-11-27</span>
+      <ul class="changes">
+        <li><strong>修复「手机发不出、电脑收不到」（重点）</strong>：手机→电脑发文字/文件全部失败的根因是 HTTPS 加密通道被网卡绑定逻辑破坏，请求以明文发到加密端口被直接拒绝。现在按协议分流，加密连接走正规 TLS 握手，发送恢复正常</li>
+        <li><strong>设备不再「刚上线就消失」</strong>：设备列表的在线保活从 12 秒放宽到 40 秒（宣告周期 15 秒），双向箭头图标常驻，不再一闪就退回离线</li>
+        <li><strong>文字消息正常进聊天记录</strong>：同一台电脑可能同时被多种协议发现，带 LocalSend 链路的设备统一走能回执的通道，解决「电脑收到了、手机这边却不记、还提示对端未确认」</li>
+      </ul>
+    </li>
+    <li>
+      <span class="ver">v1.2.49</span><span class="date">2026-11-27</span>
+      <ul class="changes">
+        <li><strong>同一台电脑只显示一个会话</strong>：一台电脑可能同时跑 LANDrop、LocalSend 等多种协议，各报各的身份，导致设备列表出现两个「WE-PC」、消息落进另一个会话。现在按设备名归并，聊天记录、待发队列、在线设备统一到同一条目</li>
+        <li><strong>诊断日志降噪</strong>：高频发现包不再刷屏，关键排查信息不再被淹没</li>
+      </ul>
+    </li>
+    <li>
+      <span class="ver">v1.2.48</span><span class="date">2026-11-27</span>
+      <ul class="changes">
+        <li><strong>修复「手机→电脑」没目标</strong>：电脑能发给手机、手机却找不到电脑可发。现在手机收到电脑的请求时会反向登记对方为可发送设备，发送目标自动出现</li>
+        <li><strong>发现能力加固</strong>：逐网卡组播 + 广播兜底 + 单播点名多路并发，复杂网络（热点 / 多网卡 / 移动数据）下更容易互相看到</li>
+        <li><strong>飞传诊断日志</strong>：设置页可一键复制飞传日志，发消息失败时可直接定位到具体环节</li>
+      </ul>
+    </li>
+    <li>
       <span class="ver">v1.2.47</span><span class="date">2026-11-20</span>
       <ul class="changes">
         <li><strong>修复「能发现、发不出」（重点）</strong>：电脑连手机热点、或手机同时开 WiFi + 移动数据 + 热点时，多网卡出口选错导致对方收不到消息。现在发送会自动按对方网段锁定正确的本机网卡出口</li>
