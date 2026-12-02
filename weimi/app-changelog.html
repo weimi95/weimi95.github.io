@@ -131,7 +131,7 @@ footer { margin-top: 2.6rem; color: var(--muted); font-size: 0.88rem; }
 <main>
   <a class="back" href="/weimi/">← 返回官网首页</a>
   <header>
-    <h1>微密文件 <span class="grad">WeiMi</span> · 更新日志<span class="badge">v1.2.50</span></h1>
+    <h1>微密文件 <span class="grad">WeiMi</span> · 更新日志<span class="badge">v1.2.51</span></h1>
     <p class="sub">
       按时间倒序记录每一版改了什么，方便日后回看「某个功能是哪一版加的」。
       下载最新版见<a href="/weimi/">官网首页</a>。
@@ -140,6 +140,13 @@ footer { margin-top: 2.6rem; color: var(--muted); font-size: 0.88rem; }
 
   <ul class="log">
     <li class="current">
+      <span class="ver">v1.2.51</span><span class="date">2026-12-02</span>
+      <ul class="changes">
+        <li><strong>飞传文件收到的瞬间进系统相册（重点）</strong>：以前微密收到的图片/视频，系统相册和微图要等很久甚至重启才看得到。现在文件一落盘就主动通知系统媒体库扫描，打开相册立即可见，无需等待或重启</li>
+        <li><strong>全链路覆盖</strong>：LocalSend、LANDrop、旧微密协议、网页快传收到并真正保存到本地的文件都会自动收录；网页快传转发给别的设备的中转文件不收录，避免污染相册</li>
+      </ul>
+    </li>
+    <li>
       <span class="ver">v1.2.50</span><span class="date">2026-11-27</span>
       <ul class="changes">
         <li><strong>修复「手机发不出、电脑收不到」（重点）</strong>：手机→电脑发文字/文件全部失败的根因是 HTTPS 加密通道被网卡绑定逻辑破坏，请求以明文发到加密端口被直接拒绝。现在按协议分流，加密连接走正规 TLS 握手，发送恢复正常</li>
