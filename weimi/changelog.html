@@ -78,7 +78,16 @@ footer { border-top: 1px solid var(--stroke); margin-top: 50px; padding: 22px 0 
 <h1>更新日志</h1>
 <p>只记录用户能感知的变化。更早的版本记录见 <a href="app-changelog.html">微密加密 App 更新日志</a>。</p>
 <section class="rel">
-<h2 id="v1-0-30">v1.0.30<span class="badge hl">最新</span></h2>
+<h2 id="v1-0-31">v1.0.31<span class="badge hl">最新</span></h2>
+<ul>
+<li>鼠标滚轮滚动更顺滑：主窗口滚动时不再抑制自身的动画帧，长列表连续滚轮不再顿挫。</li>
+<li>大目录与图片较多的文件夹滚动更跟手：滚动过程中减少重复的列表构建，滑动不再掉帧。</li>
+<li>搜索更快：命中结果改为按目录批量读取文件信息，同一目录里命中多条时不再逐条查询。</li>
+<li>地址栏搜索与全局搜索窗口的输入防抖分开设置（文件名 260ms、内容 320ms），边输边搜不再反复打断。</li>
+</ul>
+</section>
+<section class="rel">
+<h2 id="v1-0-30">v1.0.30<span class="badge"></span></h2>
 <ul>
 <li>安装包新增 Windows 防火墙入站规则：安装或升级时自动为程序放行局域网接收文件，公共网络不开放；卸载时自动清理规则。</li>
 <li>修复打印「联系表」时点击「样式」按钮后界面卡住无响应：样式窗口现在正常弹出并置于最前，关闭后可继续操作。</li>
