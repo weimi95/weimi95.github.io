@@ -78,7 +78,16 @@ footer { border-top: 1px solid var(--stroke); margin-top: 50px; padding: 22px 0 
 <h1>更新日志</h1>
 <p>只记录用户能感知的变化。更早的版本记录见 <a href="app-changelog.html">微密加密 App 更新日志</a>。</p>
 <section class="rel">
-<h2 id="v1-0-31">v1.0.31<span class="badge hl">最新</span></h2>
+<h2 id="v1-0-35">v1.0.35<span class="badge hl">最新</span></h2>
+<ul>
+<li>修复覆盖安装后双击图标没有反应、程序启动即退出的问题。</li>
+<li>修复 Win+` 快捷键呼出的是全局搜索小窗而不是主界面：现在会恢复主窗口，全局搜索仍按原快捷键呼出。</li>
+<li>诊断日志更详尽：记录会话启动、滚轮滚动决策链与滚动卡顿事件，遇到滚动空转、界面卡住时可依据日志定位原因。</li>
+<li>诊断日志上限提升到单文件 100MB，并自动保留一份上一轮日志，设置页文案同步更新。</li>
+</ul>
+</section>
+<section class="rel">
+<h2 id="v1-0-31">v1.0.31<span class="badge"></span></h2>
 <ul>
 <li>鼠标滚轮滚动更顺滑：主窗口滚动时不再抑制自身的动画帧，长列表连续滚轮不再顿挫。</li>
 <li>大目录与图片较多的文件夹滚动更跟手：滚动过程中减少重复的列表构建，滑动不再掉帧。</li>
