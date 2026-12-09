@@ -78,7 +78,17 @@ footer { border-top: 1px solid var(--stroke); margin-top: 50px; padding: 22px 0 
 <h1>更新日志</h1>
 <p>只记录用户能感知的变化。更早的版本记录见 <a href="app-changelog.html">微密加密 App 更新日志</a>。</p>
 <section class="rel">
-<h2 id="v1-0-35">v1.0.35<span class="badge hl">最新</span></h2>
+<h2 id="update-20261209">2026-12-09 更新<span class="badge hl">最新</span></h2>
+<ul>
+<li>修复飞传网页端设备重复出现、误报离线与发送失败：网页端只显示一条设备，消息可正常送达。</li>
+<li>聊天窗对 Word、Excel、PDF、视频等非图片文件显示文件缩略图。</li>
+<li>优化引擎空闲占用：空闲时扫描与广播间隔自动放慢，单核占用由约 17% 降到 1%~2%。</li>
+<li>修复大尺寸 PSD 预览在 100% 显示时反复闪烁、一直停在「正在加载预览」的问题。</li>
+<li>预览进程与主进程内存回收：预览窗口空闲自动退出、关闭后释放内存，主进程最小化或常驻托盘后自动收缩内存占用。</li>
+</ul>
+</section>
+<section class="rel">
+<h2 id="v1-0-35">v1.0.35<span class="badge"></span></h2>
 <ul>
 <li>修复覆盖安装后双击图标没有反应、程序启动即退出的问题。</li>
 <li>修复 Win+` 快捷键呼出的是全局搜索小窗而不是主界面：现在会恢复主窗口，全局搜索仍按原快捷键呼出。</li>
