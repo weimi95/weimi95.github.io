@@ -78,7 +78,16 @@ footer { border-top: 1px solid var(--stroke); margin-top: 50px; padding: 22px 0 
 <h1>更新日志</h1>
 <p>只记录用户能感知的变化。更早的版本记录见 <a href="app-changelog.html">微密加密 App 更新日志</a>。</p>
 <section class="rel">
-<h2 id="update-20261209">2026-12-09 更新<span class="badge hl">最新</span></h2>
+<h2 id="update-20261223">2026-12-23 更新<span class="badge hl">最新</span></h2>
+<ul>
+<li>飞传局域网发现改为 ARP 候选加负缓存：空闲时单核占用由约 14% 降到 1% 以下，内存与线程数同步下降，不再反复扫描未开机设备。</li>
+<li>修复文件索引进程 CPU 占用异常偏高的问题。</li>
+<li>Word 与 Excel 内置预览排版保真：字体颜色、仿宋、缩进、行距、同一段落内图片并排显示修复；复杂表格的颜色、字体与图片位置修复，xlsx 富表行高自适应。</li>
+<li>系统或 WPS 打开失败时自动回落到内置预览，不再提示「宿主不可用」。</li>
+</ul>
+</section>
+
+<h2 id="update-20261209">2026-12-09 更新<span class="badge">最新</span></h2>
 <ul>
 <li>修复飞传网页端设备重复出现、误报离线与发送失败：网页端只显示一条设备，消息可正常送达。</li>
 <li>聊天窗对 Word、Excel、PDF、视频等非图片文件显示文件缩略图。</li>
