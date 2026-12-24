@@ -131,7 +131,7 @@ footer { margin-top: 2.6rem; color: var(--muted); font-size: 0.88rem; }
 <main>
   <a class="back" href="/weimi/">← 返回官网首页</a>
   <header>
-    <h1>微密文件 <span class="grad">WeiMi</span> · 更新日志<span class="badge">v1.2.51</span></h1>
+    <h1>微密文件 <span class="grad">WeiMi</span> · 更新日志<span class="badge">v1.2.52</span></h1>
     <p class="sub">
       按时间倒序记录每一版改了什么，方便日后回看「某个功能是哪一版加的」。
       下载最新版见<a href="/weimi/">官网首页</a>。
@@ -140,6 +140,14 @@ footer { margin-top: 2.6rem; color: var(--muted); font-size: 0.88rem; }
 
   <ul class="log">
     <li class="current">
+      <span class="ver">v1.2.52</span><span class="date">2026-12-23</span>
+      <ul class="changes">
+        <li><strong>相册分享也支持「移动 / 复制原文件」</strong>：从相册选图 → 系统分享 → 微密飞传，现在发送前会弹「移除原文件」确认，选移除后只在「已发送」目录保留一份，不再占两处空间；同时修掉同名图片互相覆盖的问题</li>
+        <li><strong>不再公布 Wi-Fi Direct 假地址</strong>：自动忽略 p2p0（192.168.49.1）这类点对点虚拟网卡，网页版飞传地址只显示同局域网真正能连上的那个</li>
+        <li><strong>文字传输排障更清晰</strong>：收到文字时回包带明确成功标记并写进飞传诊断日志；对方未信任或拒收时，两端都会提示「对方可能改发 .txt 文件」，不再一头雾水</li>
+      </ul>
+    </li>
+    <li>
       <span class="ver">v1.2.51</span><span class="date">2026-12-02</span>
       <ul class="changes">
         <li><strong>飞传文件收到的瞬间进系统相册（重点）</strong>：以前微密收到的图片/视频，系统相册和微图要等很久甚至重启才看得到。现在文件一落盘就主动通知系统媒体库扫描，打开相册立即可见，无需等待或重启</li>
